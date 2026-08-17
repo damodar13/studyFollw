@@ -1,0 +1,16 @@
+
+> studyflow@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 559ms
+✓ Running next.config.ts took 45ms
+
+ GET /dashboard 200 in 3.3s (next.js: 2.9s, application-code: 371ms)
+ GET /dashboard 200 in 93ms (next.js: 12ms, application-code: 82ms)
+ GET /tasks 200 in 940ms (next.js: 867ms, application-code: 73ms)
+ GET /timer 200 in 470ms (next.js: 432ms, application-code: 38ms)
+ GET /decks 200 in 368ms (next.js: 331ms, application-code: 37ms)
+ GET /decks/1 200 in 1358ms (next.js: 1317ms, application-code: 41ms)
